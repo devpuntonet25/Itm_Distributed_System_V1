@@ -1,0 +1,47 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Environment / secrets por ambiente
+appsettings.Development.json
+appsettings.*.json
+Properties/launchSettings.json
+secrets.json
+
+# Logs
+*.log
+logs/
+
+# Bases de datos locales
+*.db
+*.mdf
+*.ldf
+
+# Testing
+TestResults/
+*.coverage
+coverage.json
+
+# Android (MAUI)
+.gradle/
+local.properties
+
+# iOS / Xcode (MAUI)
+DerivedData/
+Podfile.lock
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
