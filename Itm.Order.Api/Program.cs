@@ -144,6 +144,7 @@ app.MapHealthChecks("/health", new HealthCheckOptions
     }
 });
 
+// Este comentario se agregó para validar si el ci/cd está funcionando con GitHub Actions cuando detecta que se hicieron cambios en este microservicio
 
 
 app.Run();
